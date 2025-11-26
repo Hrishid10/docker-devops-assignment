@@ -1,0 +1,9 @@
+FROM ubuntu:latest
+
+# Run basic Linux commands
+RUN echo "Listing root directory:" && ls -la
+RUN echo "Creating test file..." && touch /tmp/test.txt
+RUN echo "Writing text into file..." && echo "Hello DevOps!" > /tmp/test.txt
+RUN echo "Displaying file content..." && cat /tmp/test.txt
+
+CMD ["bash"]
